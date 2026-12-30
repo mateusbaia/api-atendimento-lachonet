@@ -1,7 +1,7 @@
 package com.baiatech.api_atendimento_lachonet.business;
 
-import com.baiatech.api_atendimento_lachonet.infratructure.entities.User;
-import com.baiatech.api_atendimento_lachonet.infratructure.repository.UserRepository;
+import com.baiatech.api_atendimento_lachonet.infrastructure.entities.User;
+import com.baiatech.api_atendimento_lachonet.infrastructure.repository.UserRepository;
 import org.springframework.stereotype.Service;
 
 
@@ -38,5 +38,6 @@ public class UserService {
 
         userRepository.save(userEntity);
     }
+
 
 }

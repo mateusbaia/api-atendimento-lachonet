@@ -1,7 +1,7 @@
 package com.baiatech.api_atendimento_lachonet.controller;
 
 import com.baiatech.api_atendimento_lachonet.business.UserService;
-import com.baiatech.api_atendimento_lachonet.infratructure.entities.User;
+import com.baiatech.api_atendimento_lachonet.infrastructure.entities.User;
 import lombok.RequiredArgsConstructor;
 import org.springframework.http.ResponseEntity;
 import org.springframework.web.bind.annotation.*;
